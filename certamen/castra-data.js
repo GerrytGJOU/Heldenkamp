@@ -59,7 +59,8 @@ const CASTRA_BUILDINGS = [
     lat:"Midden in het kamp: hier start straks de Legio (klassenevenement).", desc:"In the middle of the camp: the Legio (class event) will start here." },
   // Nog niet geplaatst (zie CASTRA_HEROUM.md, tabel Gebouwen):
   { id:"ludus",        nm:"Nieuwe aanvallen leren",        nl:"Learning new attacks", phase:9, slot:null, maxLvl:10, cost:{ lignum:80, aes:60 } },
-  { id:"fabrica",      nm:"Smederij",      nl:"Forge",       phase:9, slot:null, maxLvl:10, cost:{ lignum:80, aes:80 } },
+  { id:"fabrica",      nm:"Smederij",      nl:"Forge",       icon:"⚒️", phase:1, slot:null, start:0, maxLvl:10, cost:{ lignum:80, aes:80 },
+    lat:"Hic arma meliora fabricantur.", desc:"Smederij: onderzoek voor je soldaten in de tower defence. Wat je hier onderzoekt, blijft gelden in elke missie." },
   { id:"heroum",       nm:"Heldenzaal",       nl:"Hall of Heroes",     icon:"⭐", phase:1, slot:{x:9,y:7}, maxLvl:10, cost:{ lignum:100, aes:100 },
     lat:"Hier wonen je helden: praat met ze, wijs ze toe aan een gebouw en neem ze mee het gevecht in.", desc:"Your heroes live here: talk to them, assign them to a building and take them into battle." },
   { id:"valetudinarium",nm:"Herstel",nl:"Healing",      icon:"🩹", phase:1, slot:{x:2,y:8}, maxLvl:10, cost:{ lignum:60, aes:40 },
